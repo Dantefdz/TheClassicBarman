@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10271f">
+  <meta name="description" content="The Classic Barman: carta de tragos y barras para eventos. Elegí entre barra básica, normal o premium.">
+  <meta property="og:title" content="The Classic Barman — Barra móvil">
+  <meta property="og:description" content="Cócteles clásicos y una barra a la medida de tu evento.">
+  <meta property="og:image" content="assets/hero.png">
+  <title>The Classic Barman — Barra móvil</title>
+  <link rel="icon" href="assets/logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="The Classic Barman, inicio">
+      <img src="assets/logo.jpg" alt="Logo de The Classic Barman">
+      <span><strong>The Classic</strong><small>Barman · Barra móvil</small></span>
+    </a>
+    <nav aria-label="Navegación principal">
+      <a href="#barras">Tipos de barra</a>
+      <a href="#carta">La carta</a>
+    </nav>
+    <a class="header-cta" href="#barras">Elegí tu barra <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-image" role="img" aria-label="Cócteles preparados en una barra cálida y elegante"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> COCTELERÍA PARA CELEBRAR</p>
+        <h1>Un buen trago.<br><em>Un gran momento.</em></h1>
+        <p class="hero-copy">Una barra con estilo, clásicos bien preparados y una propuesta pensada para tu evento.</p>
+        <a class="button button-gold" href="#barras">Descubrí las barras <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-caption"><span>THE CLASSIC BARMAN</span><span>BUENOS AIRES · ARGENTINA</span></div>
+    </section>
+
+    <section class="intro section-wrap">
+      <p class="eyebrow eyebrow-dark"><span></span> TU EVENTO, TU ESTILO</p>
+      <h2>Una barra para cada celebración</h2>
+      <p>Elegí el nivel que mejor acompaña tu encuentro. Cada opción suma nuevos sabores y mantiene los favoritos de la anterior.</p>
+      <div class="ornament" aria-hidden="true">✳</div>
+    </section>
+
+    <section class="bar-section" id="barras">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span></span> ENCONTRÁ TU PROPUESTA</p><h2>Tipos de barra</h2></div>
+          <p class="heading-note">Tres opciones, una misma pasión por los clásicos.</p>
+        </div>
+        <div class="bar-selector" role="tablist" aria-label="Elegí el tipo de barra">
+          <button class="bar-tab is-active" type="button" role="tab" aria-selected="true" data-tier="basica">
+            <span class="tab-number">01</span><span><strong>Básica</strong><small>Los infaltables</small></span><span class="tab-arrow">↗</span>
+          </button>
+          <button class="bar-tab" type="button" role="tab" aria-selected="false" data-tier="normal">
+            <span class="tab-number">02</span><span><strong>Normal</strong><small>Más variedad</small></span><span class="tab-arrow">↗</span>
+          </button>
+          <button class="bar-tab" type="button" role="tab" aria-selected="false" data-tier="premium">
+            <span class="tab-number">03</span><span><strong>Premium</strong><small>La experiencia completa</small></span><span class="tab-arrow">↗</span>
+          </button>
+        </div>
+        <div class="tier-summary" aria-live="polite">
+          <div><p class="eyebrow eyebrow-dark" id="tier-kicker">SELECCIÓN CLÁSICA</p><h3 id="tier-title">Barra Básica</h3></div>
+          <p id="tier-description">Una selección de tragos conocidos para disfrutar sin vueltas.</p>
+          <div class="count"><strong id="drink-count">6</strong><span>tragos<br>incluidos</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section-wrap" id="carta">
+      <div class="menu-heading">
+        <div><p class="eyebrow eyebrow-dark"><span></span> COCTELERÍA CLÁSICA</p><h2>La carta</h2></div>
+        <p class="menu-note">La selección se actualiza al cambiar el tipo de barra.</p>
+      </div>
+      <div class="drink-grid" id="drink-grid" aria-live="polite"></div>
+      <p class="menu-footnote"><span>✳</span> Las barras Normal y Premium incluyen todos los tragos de los niveles anteriores.</p>
+    </section>
+
+    <section class="closing">
+      <div class="closing-inner">
+        <p class="eyebrow"><span></span> THE CLASSIC BARMAN</p>
+        <h2>Que empiece<br><em>la celebración.</em></h2>
+        <p>Una barra, buenos clásicos y momentos para brindar.</p>
+        <a class="button button-outline" href="#barras">Ver tipos de barra <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="closing-seal" aria-hidden="true">TCB<br><span>✳</span><br>EST. CLASSIC</div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>© <span id="year"></span> The Classic Barman</span><span>Coctelería para celebrar · Argentina</span><a href="#inicio">Volver arriba ↑</a></footer>
+</body>
+</html>
