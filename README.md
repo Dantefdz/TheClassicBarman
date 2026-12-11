@@ -4,7 +4,7 @@ Sitio estático para promocionar la carta de tragos y los tipos de barra de The 
 
 ## Publicar con GitHub Pages
 
-El workflow `.github/workflows/pages.yml` publica el contenido de la rama `main) cuando recibe cambios. En GitHub, revisá **Settings → Pages** y seleccioná **GitHub Actions** como origen si todavía no está configurado. Después de la primera ejecución, el sitio estará en:
+El workflow `.github/workflows/pages.yml` publica el contenido de la rama `main` cuando recibe cambios. En GitHub, revisá **Settings → Pages** y seleccioná **GitHub Actions** como origen si todavía no está configurado. Después de la primera ejecución, el sitio estará en:
 
 https://dantefdz.github.io/TheClassicBarman/
 
