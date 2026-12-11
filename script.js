@@ -19,7 +19,7 @@ const drinks = [
   {name:"Mojito", tier:"premium", note:"Menta, lima y frescura", color:"#c6d6a0", accent:"#66885b", garnish:"mint",recipe:["Ron","Sweet & Sour","Jarabe","Menta","Limón","Soda","Angostura bitter"],recipeName:"Mojito",garnishNote:"Menta y triángulo de limón"},
   {name:"Pitufo", tier:"premium", note:"Dulce y azul", color:"#418cc1", accent:"#edcf6c", garnish:"lemon",recipeName:"Pitufo",recipe:["Piña Colada","Blue curazao"]},
   {name:"Iguana", tier:"premium", note:"Tropical y colorido", color:"#91b44b", accent:"#e3bd4c", garnish:"lime",recipe:["Gancia","Licor de kiwi","Sweet & Sour","Sprite"],recipeName:"Piel de iguana",garnishNote:"1 rodaja de limón"},
-  {name:"Old fashioned", tier:"premium", note:"El whiskey de siempre", color:"#ac632b", accent:"#e0ad54", garnish:"orange",recipe:["Azúcar","Whisky","Angostura","Un dash de soda"],recipeName:"Old Fashioned",garnishNote:"Naranja y cereza"},
+  {name:"Old fashioned", tier:"premium", note:"El whiskey de siempre", color:"#ac632b", accent:"#e0ad54", garnish:"orange",recipe:["Azúcar","Whisky","Angostura","Soda"],recipeName:"Old Fashioned",garnishNote:"Naranja y cereza"},
   {name:"Pantera rosa", tier:"premium", note:"Suave y rosada", color:"#e898ae", accent:"#d7bd73", garnish:"cherry",recipe:["Vodka","Piña Colada","Granadina"],recipeName:"Pantera rosa",garnishNote:"1 rodaja de naranja"}
 ];
 const tiers = {
